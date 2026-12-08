@@ -12,7 +12,7 @@
 HiCuz SOS is a 100% offline-first iOS utility. **We do not operate a backend server for the app, do not require user accounts, do not include ads or analytics SDKs, and do not collect, sell, or transmit your personal data.**
 
 ### 2. On-Device Storage
-- Your emergency contacts, chosen region, language preference, and lock screen styling are stored **exclusively on your iPhone** (`UserDefaults` & local App Group `group.com.hequbing.hicuz` to display your own Lock Screen Widget).
+- Your emergency contacts, chosen region, language preference, and lock screen styling are stored **exclusively on your iPhone** (`UserDefaults`).
 - Deleting the app permanently removes all stored data.
 
 ### 3. On-Demand Permissions
@@ -35,7 +35,7 @@ For bug reports, questions, or contributing local overseas survival guides, emai
 HiCuz SOS 是一款 100% 离线优先的本地工具。**本 App 无需注册登录、无云端后端服务器、无广告、无第三方统计与追踪 SDK，绝不收集、上传或出售您的任何个人数据。**
 
 ### 2. 本机存储
-- 您填写的紧急联系人、所在地区、母语与锁屏样式仅保存在您的 iPhone 本机（含本地 App Group `group.com.hequbing.hicuz`，仅用于向您自己的锁屏小组件同步数据）。
+- 您填写的紧急联系人、所在地区、母语与锁屏样式仅保存在您的 iPhone 本机。
 - 卸载 App 后所有数据即彻底清除。
 
 ### 3. 按需权限说明
