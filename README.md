@@ -2,7 +2,7 @@
 
 > **Not everyone has someone to call when life hits hard.**
 > 一个面向全球华语及多族裔旅居者、留学生、海外务工者与独行旅客的**开源离线应急攻略与 AI Skill 知识库**。
-> 配套 iOS App：**HiCuz SOS · 应急联系人与锁屏急救卡**（纯离线双语急救锁屏卡 + vCard 离线应急二维码 + NFC 应急手环 + 带 GPS 坐标的求援邮件 + AI Skill 提示词生成器）。
+> 配套 iOS App：**HiCuz SOS · 应急联系人与锁屏急救卡**（纯离线双语急救锁屏卡 + vCard 离线应急二维码 + 带 GPS 坐标的求援短信/邮件 + AI Skill 提示词生成器；NFC 应急手环硬件直达为后续规划）。
 
 ---
 
