@@ -77,6 +77,7 @@
   - [`places/myanmar-mandalay.md`](./places/myanmar-mandalay.md) — 缅甸曼德勒（199/191/192、曼德勒处理顺序与领保入口）
   - [`places/pakistan-karachi.md`](./places/pakistan-karachi.md) — 巴基斯坦卡拉奇（15/16/1122、安全前提下的求助顺序与领保入口）
   - [`places/pakistan-islamabad.md`](./places/pakistan-islamabad.md) — 巴基斯坦伊斯兰堡（15/16/1122、首都处理顺序与领保入口）
+  - [`places/venezuela-caracas.md`](./places/venezuela-caracas.md) — 委内瑞拉加拉加斯（911、安全前提下的求助顺序与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
