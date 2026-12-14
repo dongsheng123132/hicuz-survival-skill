@@ -79,6 +79,7 @@
   - [`places/pakistan-islamabad.md`](./places/pakistan-islamabad.md) — 巴基斯坦伊斯兰堡（15/16/1122、首都处理顺序与领保入口）
   - [`places/venezuela-caracas.md`](./places/venezuela-caracas.md) — 委内瑞拉加拉加斯（911、安全前提下的求助顺序与领保入口）
   - [`places/nigeria-lagos.md`](./places/nigeria-lagos.md) — 尼日利亚拉各斯（112、安全前提下的求助顺序与领保入口）
+  - [`places/kenya-nairobi.md`](./places/kenya-nairobi.md) — 肯尼亚内罗毕（999、安全前提下的求助顺序与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
