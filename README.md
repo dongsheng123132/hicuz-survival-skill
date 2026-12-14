@@ -79,6 +79,7 @@
   - [`places/pakistan-islamabad.md`](./places/pakistan-islamabad.md) — 巴基斯坦伊斯兰堡（15/16/1122、首都处理顺序与领保入口）
   - [`places/venezuela-caracas.md`](./places/venezuela-caracas.md) — 委内瑞拉加拉加斯（911、安全前提下的求助顺序与领保入口）
   - [`places/nigeria-lagos.md`](./places/nigeria-lagos.md) — 尼日利亚拉各斯（112、安全前提下的求助顺序与领保入口）
+  - [`places/nigeria-abuja.md`](./places/nigeria-abuja.md) — 尼日利亚阿布贾（112、首都处理顺序与领保入口）
   - [`places/kenya-nairobi.md`](./places/kenya-nairobi.md) — 肯尼亚内罗毕（999、安全前提下的求助顺序与领保入口）
   - [`places/russia-moscow.md`](./places/russia-moscow.md) — 俄罗斯莫斯科（112/102/103、求助顺序与领保入口）
 
