@@ -85,6 +85,7 @@
   - [`places/russia-moscow.md`](./places/russia-moscow.md) — 俄罗斯莫斯科（112/102/103、求助顺序与领保入口）
   - [`places/russia-vladivostok.md`](./places/russia-vladivostok.md) — 俄罗斯海参崴（112/102/103、远东处理顺序与领保入口）
   - [`places/uganda-kampala.md`](./places/uganda-kampala.md) — 乌干达坎帕拉（999/112、安全前提下的求助顺序与领保入口）
+  - [`places/kyrgyzstan-bishkek.md`](./places/kyrgyzstan-bishkek.md) — 吉尔吉斯斯坦比什凯克（112/102/103、求助顺序与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
