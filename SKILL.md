@@ -152,3 +152,7 @@ HiCuz SOS 邮件通常包含：**求助人称呼 / 事件类型 / GPS 坐标 / �
 ## 8. 免责声明（每次输出末尾附一行）
 
 > 本回答基于社区整理的公开信息，**不能替代当地急救服务与官方机构**。号码与政策可能变化，请以官方渠道为准；紧急情况请先拨打当地急救电话。
+
+---
+
+**先做一次锁屏自查**：[三步自查](https://apps.hequbing.com/zh/apps/hicuz-sos/#check) · [订阅每月城市指南](https://apps.hequbing.com/zh/apps/hicuz-sos/#updates)（最多每月 1 封，随时退订）
