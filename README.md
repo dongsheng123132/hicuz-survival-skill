@@ -64,6 +64,7 @@
   - [`places/laos-vientiane.md`](./places/laos-vientiane.md) — 老挝万象（报警/急救/公益救援车 1623 与防坑提醒）
   - [`places/australia-melbourne.md`](./places/australia-melbourne.md) — 澳大利亚墨尔本与维州（重大事件报警、领保、医院与遗体交接、境外家属求助及费用跟进）
   - [`places/canada-toronto.md`](./places/canada-toronto.md) — 加拿大多伦多（911 中文口译、非紧急报警、失踪报案与领保入口）
+  - [`places/singapore.md`](./places/singapore.md) — 新加坡（999/995、警察非紧急热线、医院查询与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
