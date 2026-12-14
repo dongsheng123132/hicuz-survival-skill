@@ -12,3 +12,7 @@
 - **防坑提醒**：
   - 切勿轻信任何自称“高薪客服/园区/包机票签证”的熟人或老乡群私聊。
   - 护照切勿交由陌生人或非正规中介扣押。
+
+---
+
+**先做一次锁屏自查**：[三步自查](https://apps.hequbing.com/zh/apps/hicuz-sos/#check) · [订阅每月城市指南](https://apps.hequbing.com/zh/apps/hicuz-sos/#updates)（最多每月 1 封，随时退订）

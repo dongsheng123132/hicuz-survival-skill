@@ -11,3 +11,7 @@
 - **官方来源**：
   - `https://www.911.gov/calling-911/frequently-asked-questions/`
   - `https://www.nyc.gov/html/hhc/downloads/pdf/hhc-patient-bill-of-rights.pdf`
+
+---
+
+**先做一次锁屏自查**：[三步自查](https://apps.hequbing.com/zh/apps/hicuz-sos/#check) · [订阅每月城市指南](https://apps.hequbing.com/zh/apps/hicuz-sos/#updates)（最多每月 1 封，随时退订）

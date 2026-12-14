@@ -13,3 +13,7 @@
 - **海岛/偏远地区特别提醒**：
   - 外岛（如玛玛努卡群岛、亚萨瓦群岛）医疗条件有限，遇重伤或急症需第一时间联系酒店前台与旅游保险启动医疗转运至楠迪或苏瓦大医院（如 CWM Hospital Suva / Lautoka Hospital）。
   - 提前把离线锁屏急救卡（`HiCuz`）设为锁屏，外岛弱网断信号时路人可直接扫离线 vCard 联系家人。
+
+---
+
+**先做一次锁屏自查**：[三步自查](https://apps.hequbing.com/zh/apps/hicuz-sos/#check) · [订阅每月城市指南](https://apps.hequbing.com/zh/apps/hicuz-sos/#updates)（最多每月 1 封，随时退订）

@@ -80,3 +80,7 @@ Callback/reply: [international phone number or email]. Best time to reach me: [d
 1. 看到有人动别人的车且现场可能升级，先拉开距离，请店员或在场人员报警并报清位置，让调度员尽早知道现场情况。［reviewedAt: 2026-12-08］ [维州警方报警指引](https://www.police.vic.gov.au/report)
 2. 由一名联系人记下事件编号和承办警局，尽快发给境外家属，让家属下一次询问时能接上同一个案件。［reviewedAt: 2026-12-08］ [维州受害者案件跟进说明](https://www.victimsofcrime.vic.gov.au/getting-information-about-investigation)
 3. 尽早向平台书面索取有效保单和理赔渠道，同时留好殡葬报价与收据，让家属能尽快核对各项支出由谁承担。［reviewedAt: 2026-12-08］ [平台保险责任](https://www.fairwork.gov.au/find-help-for/regulated-workers/minimum-standards-for-on-demand-delivery-workers/rules-in-the-on-demand-delivery-order) · [维州殡葬费援助](https://www.victimsofcrime.vic.gov.au/funeral-expenses)
+
+---
+
+**先做一次锁屏自查**：[三步自查](https://apps.hequbing.com/zh/apps/hicuz-sos/#check) · [订阅每月城市指南](https://apps.hequbing.com/zh/apps/hicuz-sos/#updates)（最多每月 1 封，随时退订）
