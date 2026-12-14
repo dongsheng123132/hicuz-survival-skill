@@ -71,6 +71,7 @@
   - [`places/australia-sydney.md`](./places/australia-sydney.md) — 澳大利亚悉尼（000、非紧急警察协助 131 444、口译与领保入口）
   - [`places/newzealand-auckland.md`](./places/newzealand-auckland.md) — 新西兰奥克兰（111、非紧急警察 105、失踪报案与领保入口）
   - [`places/thailand-bangkok.md`](./places/thailand-bangkok.md) — 泰国曼谷（191/1669/199、医院查询、失踪报案与领保入口）
+  - [`places/cambodia-phnompenh.md`](./places/cambodia-phnompenh.md) — 柬埔寨金边（117/118/119、失联/被困处理顺序与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
