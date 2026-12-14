@@ -68,6 +68,7 @@
   - [`places/philippines-manila.md`](./places/philippines-manila.md) — 菲律宾马尼拉（911、失联/被困处理顺序与领保入口）
   - [`places/malaysia-kualalumpur.md`](./places/malaysia-kualalumpur.md) — 马来西亚吉隆坡（999、医院查询、失踪报案与领保入口）
   - [`places/canada-vancouver.md`](./places/canada-vancouver.md) — 加拿大温哥华（911 中文口译、失踪报案与领保入口）
+  - [`places/australia-sydney.md`](./places/australia-sydney.md) — 澳大利亚悉尼（000、非紧急警察协助 131 444、口译与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
