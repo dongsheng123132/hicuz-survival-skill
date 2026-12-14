@@ -77,6 +77,7 @@
   - [`places/myanmar-mandalay.md`](./places/myanmar-mandalay.md) — 缅甸曼德勒（199/191/192、曼德勒处理顺序与领保入口）
   - [`places/pakistan-karachi.md`](./places/pakistan-karachi.md) — 巴基斯坦卡拉奇（15/16/1122、安全前提下的求助顺序与领保入口）
   - [`places/pakistan-islamabad.md`](./places/pakistan-islamabad.md) — 巴基斯坦伊斯兰堡（15/16/1122、首都处理顺序与领保入口）
+  - [`places/pakistan-lahore.md`](./places/pakistan-lahore.md) — 巴基斯坦拉合尔（15/16/1122、拉合尔处理顺序与领保入口）
   - [`places/venezuela-caracas.md`](./places/venezuela-caracas.md) — 委内瑞拉加拉加斯（911、安全前提下的求助顺序与领保入口）
   - [`places/nigeria-lagos.md`](./places/nigeria-lagos.md) — 尼日利亚拉各斯（112、安全前提下的求助顺序与领保入口）
   - [`places/nigeria-abuja.md`](./places/nigeria-abuja.md) — 尼日利亚阿布贾（112、首都处理顺序与领保入口）
