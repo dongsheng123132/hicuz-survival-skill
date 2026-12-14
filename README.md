@@ -74,6 +74,7 @@
   - [`places/cambodia-phnompenh.md`](./places/cambodia-phnompenh.md) — 柬埔寨金边（117/118/119、失联/被困处理顺序与领保入口）
   - [`places/cambodia-sihanoukville.md`](./places/cambodia-sihanoukville.md) — 柬埔寨西哈努克港（117/118/119、西港处理顺序与领保入口）
   - [`places/myanmar-yangon.md`](./places/myanmar-yangon.md) — 缅甸仰光（199/191/192、安全前提下的求助顺序与领保入口）
+  - [`places/myanmar-mandalay.md`](./places/myanmar-mandalay.md) — 缅甸曼德勒（199/191/192、曼德勒处理顺序与领保入口）
 
 ## 怎么投稿（没有 GitHub 账号也可以）
 
